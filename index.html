@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hufflepuff Doğum Günü Sürprizi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="Ata_1-removebg-preview.png" />
+    <link rel="preload" as="image" href="Ata_2-removebg-preview.png" />
+    <link rel="preload" as="image" href="Ata_3-removebg-preview.png" />
+    <link rel="preload" as="image" href="Ata_4-removebg-preview.png" />
+    <link rel="preload" as="image" href="Ata_5-removebg-preview.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="not-loaded">
+    <div class="splash" data-splash>
+      <div class="splash__content" role="status" aria-live="polite">
+        <p class="splash__headline">
+          <span class="splash__headline-main">WizardscomingRPG</span>
+          <span class="splash__headline-sub">Presents</span>
+        </p>
+      </div>
+      <div class="splash__scene" aria-hidden="true">
+        <div class="night"></div>
+        <div class="flowers">
+          <div class="flower flower--1">
+            <div class="flower__leafs flower__leafs--1">
+              <div class="flower__leaf flower__leaf--1"></div>
+              <div class="flower__leaf flower__leaf--2"></div>
+              <div class="flower__leaf flower__leaf--3"></div>
+              <div class="flower__leaf flower__leaf--4"></div>
+              <div class="flower__white-circle"></div>
+              <div class="flower__light flower__light--1"></div>
+              <div class="flower__light flower__light--2"></div>
+              <div class="flower__light flower__light--3"></div>
+              <div class="flower__light flower__light--4"></div>
+              <div class="flower__light flower__light--5"></div>
+              <div class="flower__light flower__light--6"></div>
+              <div class="flower__light flower__light--7"></div>
+              <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+              <div class="flower__line__leaf flower__line__leaf--1"></div>
+              <div class="flower__line__leaf flower__line__leaf--2"></div>
+              <div class="flower__line__leaf flower__line__leaf--3"></div>
+              <div class="flower__line__leaf flower__line__leaf--4"></div>
+              <div class="flower__line__leaf flower__line__leaf--5"></div>
+              <div class="flower__line__leaf flower__line__leaf--6"></div>
+            </div>
+          </div>
+          <div class="flower flower--2">
+            <div class="flower__leafs flower__leafs--2">
+              <div class="flower__leaf flower__leaf--1"></div>
+              <div class="flower__leaf flower__leaf--2"></div>
+              <div class="flower__leaf flower__leaf--3"></div>
+              <div class="flower__leaf flower__leaf--4"></div>
+              <div class="flower__white-circle"></div>
+              <div class="flower__light flower__light--1"></div>
+              <div class="flower__light flower__light--2"></div>
+              <div class="flower__light flower__light--3"></div>
+              <div class="flower__light flower__light--4"></div>
+              <div class="flower__light flower__light--5"></div>
+              <div class="flower__light flower__light--6"></div>
+              <div class="flower__light flower__light--7"></div>
+              <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+              <div class="flower__line__leaf flower__line__leaf--1"></div>
+              <div class="flower__line__leaf flower__line__leaf--2"></div>
+              <div class="flower__line__leaf flower__line__leaf--3"></div>
+              <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+          </div>
+          <div class="flower flower--3">
+            <div class="flower__leafs flower__leafs--3">
+              <div class="flower__leaf flower__leaf--1"></div>
+              <div class="flower__leaf flower__leaf--2"></div>
+              <div class="flower__leaf flower__leaf--3"></div>
+              <div class="flower__leaf flower__leaf--4"></div>
+              <div class="flower__white-circle"></div>
+              <div class="flower__light flower__light--1"></div>
+              <div class="flower__light flower__light--2"></div>
+              <div class="flower__light flower__light--3"></div>
+              <div class="flower__light flower__light--4"></div>
+              <div class="flower__light flower__light--5"></div>
+              <div class="flower__light flower__light--6"></div>
+              <div class="flower__light flower__light--7"></div>
+              <div class="flower__light flower__light--8"></div>
+            </div>
+            <div class="flower__line">
+              <div class="flower__line__leaf flower__line__leaf--1"></div>
+              <div class="flower__line__leaf flower__line__leaf--2"></div>
+              <div class="flower__line__leaf flower__line__leaf--3"></div>
+              <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+          </div>
+          <div class="grow-ans" style="--d:1.2s">
+            <div class="flower__g-long">
+              <div class="flower__g-long__top"></div>
+              <div class="flower__g-long__bottom"></div>
+            </div>
+          </div>
+          <div class="growing-grass">
+            <div class="flower__grass flower__grass--1">
+              <div class="flower__grass--top"></div>
+              <div class="flower__grass--bottom"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+              <div class="flower__grass__overlay"></div>
+            </div>
+          </div>
+          <div class="growing-grass">
+            <div class="flower__grass flower__grass--2">
+              <div class="flower__grass--top"></div>
+              <div class="flower__grass--bottom"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+              <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+              <div class="flower__grass__overlay"></div>
+            </div>
+          </div>
+          <div class="grow-ans" style="--d:2.4s">
+            <div class="flower__g-right flower__g-right--1">
+              <div class="leaf"></div>
+            </div>
+          </div>
+          <div class="grow-ans" style="--d:2.8s">
+            <div class="flower__g-right flower__g-right--2">
+              <div class="leaf"></div>
+            </div>
+          </div>
+          <div class="grow-ans" style="--d:2.8s">
+            <div class="flower__g-front">
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8">
+                <div class="flower__g-front__leaf"></div>
+              </div>
+              <div class="flower__g-front__line"></div>
+            </div>
+          </div>
+          <div class="grow-ans" style="--d:3.2s">
+            <div class="flower__g-fr">
+              <div class="leaf"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+              <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--0">
+            <div class="grow-ans" style="--d:3s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:2.2s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.4s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.6s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--1">
+            <div class="grow-ans" style="--d:3.6s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.8s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:4s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.2s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--2">
+            <div class="grow-ans" style="--d:4s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.2s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.4s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.6s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--3">
+            <div class="grow-ans" style="--d:4s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.2s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:3s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.6s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--4">
+            <div class="grow-ans" style="--d:4s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.2s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:3s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.6s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--5">
+            <div class="grow-ans" style="--d:4s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.2s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:3s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.6s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--6">
+            <div class="grow-ans" style="--d:4.2s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.4s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.6s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:4.8s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+          <div class="long-g long-g--7">
+            <div class="grow-ans" style="--d:3s">
+              <div class="leaf leaf--0"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.2s">
+              <div class="leaf leaf--1"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.5s">
+              <div class="leaf leaf--2"></div>
+            </div>
+            <div class="grow-ans" style="--d:3.6s">
+              <div class="leaf leaf--3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="site-nav" role="navigation">
+      <div class="nav__inner container">
+        <a class="nav__logo" href="#hero">Hufflepuff Salonu</a>
+        <button class="nav__toggle" type="button" aria-label="Menüyü aç/kapat" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav__links">
+          <li><a href="#hero">Ana Sayfa</a></li>
+          <li><a href="#blessings">Dilekler</a></li>
+          <li><a href="#avatars">Portreler</a></li>
+          <li><a href="#message">Mesaj</a></li>
+        </ul>
+        <a class="btn" href="#message">Dilek Gönder</a>
+      </div>
+    </nav>
+
+    <main id="page">
+      <section id="hero" class="hero section section--dark" aria-labelledby="hero-title">
+        <div class="hero__background" aria-hidden="true"></div>
+        <div class="sparkle-field" data-sparkles></div>
+        <div class="hero__grid container">
+          <div class="hero__content">
+            <p class="eyebrow">Hufflepuff Hanesi</p>
+            <h1 id="hero-title">İyi ki Doğdun, Güneş Işığı Perisi</h1>
+            <p class="lede">
+              Sadakatın ışıldadığı, çaydanlıkların şarkı söylediği ortak salonun sıcaklığına sokul; Hufflepuff'ın
+              sadık cesareti bütün karanlık tünelleri aydınlatıyor.
+            </p>
+            <div class="hero__actions">
+              <a class="btn" href="#avatars">Portrelerle Tanış</a>
+              <a class="btn btn--ghost" href="#message">Bir Dilek Paylaş</a>
+            </div>
+          </div>
+          <div class="hero__banner" aria-hidden="true">
+            <figure class="hero__portrait">
+              <img
+                src="Ceren.jpg"
+                alt="Hufflepuff salonunda gülümseyen Ceren"
+                class="hero__photo"
+                loading="eager"
+              />
+            </figure>
+            <div class="hero__sigil">
+              <span class="hero__sigil-label">Porsuk Ruhu</span>
+              <p>Sadık · Sabırlı · Nazik</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="blessings" class="section section--cream" aria-labelledby="blessings-title">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Ufak Notlar</p>
+            <h2 id="blessings-title">Neden Mükemmelsin</h2>
+            <p class="section__lede">
+              Her bir parşömen, neden mükemmel bir insan olduğunu hatırlatan ufak notlar içerir. Hufflepuff ruhunu
+              taşıyan bu parşömenleri iyi sakla, böylece ne kadar harika birisi olduğunu asla unutmazsın.
+            </p>
+          </div>
+
+          <div class="divider" aria-hidden="true">
+            <span class="divider__line"></span>
+            <span class="divider__runes">✶ ✷ ✶</span>
+            <span class="divider__line"></span>
+          </div>
+
+          <div class="card-grid">
+            <article class="parchment-card">
+              <h3>Işıltın</h3>
+              <p>Bulunduğun her ortamı neşen ile aydınlatmayı başarıyorsun. Gözler hep senin üzerinde.</p>
+            </article>
+            <article class="parchment-card">
+              <h3>Sadakatin</h3>
+              <p>Bizi asla yalnız bırakmıyorsun. Ne bok yersek yiyelim biliyoruz ki arkamızda bir Ceren var.</p>
+            </article>
+            <article class="parchment-card">
+              <h3>Zekan</h3>
+              <p>Bütün sorunlarımıza her zaman bir cevabın var. En karanlık tünelleri bile bizim için aydınlatmayı başarıyorsun.</p>
+            </article>
+            <article class="parchment-card">
+              <h3>Şefkatin</h3>
+              <p>Her ne kadar senden korksak da ve bazen salaklık yapsak da kalbinde bizim için yumuşak bir yer var. </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="avatars" class="section section--dark" aria-labelledby="avatars-title">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Canlı Yoldaşlar</p>
+            <h2 id="avatars-title">Sadık Dostların Portre Galerisi</h2>
+            <p class="section__lede">
+              Herhangi bir portre üzerine geldiğinde canlı çerçeveler uyanır ve seni seven dostların her biriyle tanışırsın.
+            </p>
+          </div>
+
+          <div class="avatar-grid">
+            <article class="avatar-card">
+              <header>
+                <h3>Ata</h3>
+                <p>Happy birthday to my marriage practiced wife. I wish you lots of love, laughter and maybe (deffinetly) sex.</p>
+              </header>
+              <figure class="portrait portrait--library">
+                <img
+                  id="characterFrame"
+                  src="Animation1/Ata_1-removebg-preview.png"
+                  alt="Doğum günü sahibinin canlanan portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Berfin</h3>
+                <p>No matter the distance I will always be there for you and support you.</p>
+              </header>
+              <figure class="portrait portrait--crimson">
+                <img
+                  id="characterFrameBerfin"
+                  src="Animation2/Berfin_1.png"
+                  alt="Kızıl ışıklar altında dans eden Berfin'in animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Emre</h3>
+                <p>İyi ki varsın mama, seni dellendirebileceğim nice mutlu yıllara. (Eva gelirse selam söyleyin)</p>
+              </header>
+              <figure class="portrait portrait--ramses">
+                <img
+                  id="characterFrameAnimation3"
+                  src="Animation3/Chibi_Arab_Academic_Male-removebg-preview.png"
+                  alt="Parşömen açan bilginin animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Soner</h3>
+                <p>Hediyeleri beğenmezsen Tuna'ya sokabilirsin xd İyi ki doğdun</p>
+              </header>
+              <figure class="portrait portrait--charms">
+                <img
+                  id="characterFrameAnimation4"
+                  src="Animation4/Soner_1.png"
+                  alt="Büyü çalışan Soner'in animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Selin</h3>
+                <p>
+                  Umarım geleceğinde bol bol bir monster kutusu kadar olur.<br />
+                  Keep whorifying everyone.
+                </p>
+              </header>
+              <figure class="portrait portrait--pisa">
+                <img
+                  id="characterFrameAnimation5"
+                  src="Animation5/Selin1.png"
+                  alt="Pisa'nın eğik kulesi yanında poz veren Selin'in animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Selin</h3>
+                <p>İyi ki doğdun sen olmasan Emre'yi korkutacak kimse olmazdı iyi ki varsın</p>
+              </header>
+              <figure class="portrait portrait--stage">
+                <img
+                  id="characterFrameAnimation6"
+                  src="Animation6/Selin1.png"
+                  alt="Ay ışığıyla aydınlanan sahnede performans sergileyen Selin'in animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Cenk</h3>
+                <p> İyi ki doğdun hermana.</p>
+              </header>
+              <figure class="portrait portrait--anitkabir">
+                <img
+                  id="characterFrameAnimation7"
+                  src="Animation7/Cenk1.png"
+                  alt="Anıtkabir'deki kahramanları selamlayan Cenk'in animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Tuna</h3>
+                <p>Happy Birthday to us, bitch. Fuck it, we roll.</p>
+              </header>
+              <figure class="portrait portrait--dragon">
+                <img
+                  id="characterFrameAnimation8"
+                  src="Animation8/Tunahan1.png"
+                  alt="Gece vakti kalede ejderhalarla yüzleşen Tuna'nın animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Şura</h3>
+                <p>
+                  İyi geceler<br>
+                  Tatlı rüyalar <br>
+                  Kovalasın seni<br>
+                  Doğum günü olan Hufflepuff'lar.
+                </p>
+              </header>
+              <figure class="portrait portrait--commonroom">
+                <img
+                  id="characterFrameAnimation9"
+                  src="Animation9/Sura1.png"
+                  alt="Ortak odada kitap okuyan Şura'nın animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Ada</h3>
+                <p>
+                  Dünyanin en harika arkadaşlarından birisin ve tekrar görüşmeye 
+                  başladığımız için çok mutluyum.Nice bol bol eğleneceğin yaşlara cooooooookk seviliyon <33
+                </p>
+              </header>
+              <figure class="portrait portrait--island">
+                <img
+                  id="characterFrameAnimation10"
+                  src="Animation10/Ada1.png"
+                  alt="Fenerin yanında parıldayan Ada'nın animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Toprak</h3>
+                <p>Doğum günün kutlu olsun, umarım yeni yaşını çok güzel geçirirsinnn</p>
+              </header>
+              <figure class="portrait portrait--encore">
+                <img
+                  id="characterFrameAnimation11"
+                  src="Animation11/Toprak1.png"
+                  alt="Büyülü sahnede performans sergileyen Toprak'ın animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+
+            <article class="avatar-card">
+              <header>
+                <h3>Işıl</h3>
+                <p>İyiki doğmuşsun kişisel bacım nice gloriada bağıra çağıra aşk hayatımızı herkese anlattığımız datelerimize ❤‍🔥
+                </p>
+              </header>
+              <figure class="portrait portrait--club">
+                <img
+                  id="characterFrameAnimation12"
+                  src="Animation12/Isil1.png"
+                  alt="Büyülü kulüp ışıkları arasında Işıl'ın animasyonlu portresi"
+                  tabindex="0"
+                  draggable="false"
+                />
+
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="message" class="section section--cream" aria-labelledby="message-title">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Gönülden</p>
+            <h2 id="message-title">Her Daim Sabırlı, Her Daim Altın</h2>
+            <p class="section__lede">
+              Sönmek bilmeyen neşen ve kocaman kalbin herkesi bir arada tutuyor.
+            </p>
+          </div>
+          <article class="message-card">
+            <div class="message-card__intro">
+              <p>
+                Sadakatin bizi zor günlerden geçirirken, yeni yaşın için sıcacık mesajlar bırakmak istedik.
+                Aşağıdaki cümlelerden ilham alabilir ya da tamamen kendi sözlerini yazabilirsin; tercih senin.
+              </p>
+            </div>
+            <div class="template-chips" role="group" aria-label="Hazır mesajlar">
+              <button
+                type="button"
+                class="template-chip"
+                data-template="Işıltın girdiğin her yeri aydınlatmaya devam etsin, yüzünden gülümseme hiç eksik olmasın. Sadakatin ve güzel kalbin sayesinde etrafındakiler kendini daha güçlü hissediyor. Yeni yaşında sana sadece huzur, kahkaha ve bolca mutluluk diliyorum."
+              >
+                Sönmesin Neşen
+              </button>
+              <button
+                type="button"
+                class="template-chip"
+                data-template="Zekan ve çalışkanlığın seni her zaman hayallerine bir adım daha yaklaştırsın. Yoluna çıkan her engel, içindeki güçle kolayca aşılsın. Yeni yaşında sana hem sihir dolu anlar hem de hak ettiğin tüm başarıları diliyorum."
+              >
+                Başarılarının Devamı
+              </button>
+              <button
+                type="button"
+                class="template-chip"
+                data-template="Sadakatin, dostluğun ve o sıcak enerjin hayatına hep doğru insanları çeksin. Yanında kendini güvende hissettiren nadir insanlardansın. Bu yeni yaşında kalbinden geçen tüm dileklerin güzelliklerle gerçekleşmesini diliyorum."
+              >
+                Dostluğun Gücü
+              </button>
+            </div>
+            <form class="contact-form" id="contactForm" novalidate>
+              <input
+                type="hidden"
+                name="access_key"
+                value="4442d0d2-0483-4aae-a735-4a9faf420473"
+                data-web3forms-key
+              />
+              <input type="hidden" name="subject" value="Hearth Contact Form" />
+              <input type="hidden" name="from_name" value="Hufflepuff Hearth" />
+              <div class="form-field">
+                <label for="contactName">Adın</label>
+                <input type="text" id="contactName" name="name" placeholder="Adını yaz" required />
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">E-posta</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  inputmode="email"
+                  placeholder="E-posta adresin (isteğe bağlı)"
+                />
+              </div>
+              <div class="form-field">
+                <label for="contactMessage">Mesajın</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Duygularını buraya dök"
+                  required
+                ></textarea>
+              </div>
+              <div class="contact-form__actions">
+                <button type="submit" class="btn">Mesajı Gönder</button>
+                <span class="contact-form__feedback" data-contact-feedback aria-live="polite"></span>
+              </div>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <section id="wishmaker" class="section section--dark" aria-labelledby="wishmaker-title">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Dilek Ritüeli</p>
+            <h2 id="wishmaker-title">Pastayı Üfle, Mektupları Aç</h2>
+          </div>
+        </div>
+
+        <div class="cake-experience" data-cake-experience>
+          <div
+            id="cake-canvas"
+            class="cake-experience__canvas"
+            tabindex="0"
+            aria-label="3B doğum günü pastası deneyimi"
+          ></div>
+          <p id="instructions" class="cake-experience__instructions" aria-live="polite">
+            🎂 Dilek tut ve pastaya tıkla! 🎂
+          </p>
+          <p
+            id="scroll-instruction"
+            class="cake-experience__instructions cake-experience__instructions--secondary"
+            aria-live="polite"
+          >
+            📜 Okumak için aşağı kaydır. 📜
+          </p>
+          <audio id="birthday-audio" preload="none" src="20251124-1807-40.6208414.mp3">
+            Tarayıcın ses çalamıyor.
+          </audio>
+          <canvas id="confetti-canvas" class="cake-experience__confetti"></canvas>
+          <article
+            id="letter-primary"
+            class="cake-experience__letter cake-experience__letter--primary"
+            aria-live="polite"
+            aria-label="Doğum günü mektubu"
+            aria-hidden="true"
+          >
+            <h3>Sevgili Ceren,</h3>
+            <p>
+              Tanıştığımız günden beri hayat kalitemin ne kadar arttığını gösteren bir grafik de eklemek
+              istedim ancak ekrana sığmadı. Yaptığım bilimsel araştırmalar gösteriyor ki bir insanın sahip
+              olabileceği en iyi arkadaşsın (Öksüz, 2025). Herkese bir Ceren lazım ancak her yeri aradım,
+              senden sadece bir tane var. O yüzden arkadaşın olmayan insanlar şansına küssün!
+            </p>
+            <p>
+              Umarım önümüzdeki yıllar hayatının en güzel yılları olur. Seni kaybedenlerin ağladığı,
+              seninse hep güldüğün bir yıl olsun. Arkadaşların olarak öyle olacağından emin olacağız,
+              şüphen olmasın. Bazı insanların hayatında çok önemli bir yere sahip olduğunu ve ne kadar
+              sevildiğini asla unutma. İyi ki doğdun ve hayat seni karşımıza çıkardı.
+            </p>
+            <p>En iyi dileklerimle,<br />Ejderha Delisi Tuna</p>
+          </article>
+          <article
+            id="letter-secondary"
+            class="cake-experience__letter cake-experience__letter--secondary"
+            aria-live="polite"
+            aria-label="Doğum günü şiiri"
+            aria-hidden="true"
+          >
+            <h3>Ufak Bir Şiir</h3>
+            <p>
+              Caziben olay olmuş, sen geçince Wi-Fi bile bağlanmak ister.<br />
+              Ellerinde sihir mi var, her dokunduğun azıcık yanar, azıcık güler.<br />
+              Rakı da sensiz tatsız, sabahı da, ama sen gene saçmalarsın hatırlamazsın.<br />
+              Eeee, doğum günün bugün - yatayda da dikeyde de kutlanır artık, sen bilirsin…<br />
+              Neyse, seni seviyoruz lan, kafiye bulamadım
+            </p>
+            <p>- Cenk the Hermano</p>
+          </article>
+        </div>
+        <div class="cake-experience__spacer" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer class="footer section section--dark">
+      <div class="container">
+        <p>Hufflepuff gururuyla hazırlandı · Parlamaya devam et, doğum günü porsuğu.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
